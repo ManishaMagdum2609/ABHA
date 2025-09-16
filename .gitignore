@@ -1,0 +1,75 @@
+# -----------------------------
+# Visual Studio / .NET
+# -----------------------------
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# DotCover
+*.dotCover
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Rider
+.idea/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+*.psmdcp
+*.ps1
+project.lock.json
+project.fragment.lock.json
+
+# Others
+*.dbmdl
+*.bak
+*.backup
+*.BLOB
+*.pdb
+*.cache
+*.config
+*.ldb
+
+# -----------------------------
+# Angular / Node.js
+# -----------------------------
+node_modules/
+dist/
+tmp/
+temp/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Angular build
+.angular/
+.angular/cache/
+
+# Environment files
+*.env
+.env.*
