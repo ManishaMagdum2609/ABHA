@@ -1,0 +1,15 @@
+namespace Backend.Core.Application.DTOs
+{
+    public class AbdmConfigDTO
+    {
+        public string ClientId { get; set; }
+        public string ClientSecret { get; set; }
+        public string TokenUrl { get; set; }
+        public string PublicKeyUrl { get; set; }
+        public string AbhaOtpRequestUrl { get; set; }
+        public string AbhaCreationUrl { get; set; }
+        public string AbhaLoginUrl { get; set; }
+        public string AbhaLoginOtpRequestUrl { get; set; }
+        public string SearchAbhaUrl { get; set; }
+    }
+}

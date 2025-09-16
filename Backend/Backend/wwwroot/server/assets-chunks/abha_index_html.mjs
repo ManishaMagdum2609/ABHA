@@ -1,0 +1,14 @@
+export default `<!DOCTYPE html><html lang="en" data-beasties-container><head>
+  <meta charset="utf-8">
+  <title>ABDM</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="styles-5INURTSO.css"><style ng-app-id="ng">[_nghost-ng-c2313689882]{display:flex;justify-content:center;align-items:center;height:100vh;background-color:#f2f4f7}body[_ngcontent-ng-c2313689882], html[_ngcontent-ng-c2313689882]{height:100%;margin:0;display:flex;justify-content:center;align-items:center;background-color:#f2f4f7;font-family:Arial,sans-serif}.container[_ngcontent-ng-c2313689882]{background:#fff;padding:30px;border-radius:8px;box-shadow:0 4px 12px #0000001a;width:350px;text-align:center}.form-group[_ngcontent-ng-c2313689882]{margin-bottom:15px;text-align:left}label[_ngcontent-ng-c2313689882]{font-weight:700;display:block;margin-bottom:5px}input[type=text][_ngcontent-ng-c2313689882]{width:100%;padding:8px;border-radius:4px;border:1px solid #ccc;box-sizing:border-box;margin-bottom:10px}button[_ngcontent-ng-c2313689882]{padding:8px 16px;margin-top:10px;background-color:#486e97;color:#fff;border:none;border-radius:4px;cursor:pointer}button[_ngcontent-ng-c2313689882]:hover{background-color:#0056b3}.error[_ngcontent-ng-c2313689882]{color:red;font-weight:700;margin-bottom:10px}.popup[_ngcontent-ng-c2313689882]{background:#f8f9fa;padding:15px;border-radius:6px;border:1px solid #ddd;margin-top:15px;text-align:left}pre[_ngcontent-ng-c2313689882]{background-color:#f8f9fa;padding:10px;border-radius:4px;border:1px solid #ddd;text-align:left}table[_ngcontent-ng-c2313689882]{width:100%;border-collapse:collapse;margin-top:1rem}table[_ngcontent-ng-c2313689882], th[_ngcontent-ng-c2313689882], td[_ngcontent-ng-c2313689882]{border:1px solid #333}th[_ngcontent-ng-c2313689882], td[_ngcontent-ng-c2313689882]{padding:8px;text-align:left}</style></head>
+<body>
+  <app-root ng-version="20.2.4" ng-server-context="ssg"><router-outlet></router-outlet><app-abha _nghost-ng-c2313689882><div _ngcontent-ng-c2313689882 class="container"><h3 _ngcontent-ng-c2313689882>ABHA Registration</h3><div _ngcontent-ng-c2313689882 class="form-group"><label _ngcontent-ng-c2313689882>Enter Mobile Number</label><input _ngcontent-ng-c2313689882 type="text" maxlength="10" value><button _ngcontent-ng-c2313689882 disabled> Send OTP </button></div><!----><!----></div></app-abha><!----></app-root>
+<link rel="modulepreload" href="chunk-CFZXPKBK.js"><script src="polyfills-5CFQRCPP.js" type="module"></script><script src="main-VEBZJSB3.js" type="module"></script>
+<link rel="modulepreload" href="chunk-RTWMCAJF.js">
+
+
+</body></html>`;
